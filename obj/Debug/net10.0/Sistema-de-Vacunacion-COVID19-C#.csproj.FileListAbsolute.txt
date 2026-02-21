@@ -1,0 +1,14 @@
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\bin\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.exe
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\bin\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.deps.json
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\bin\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.runtimeconfig.json
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\bin\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\bin\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.pdb
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.AssemblyInfoInputs.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.AssemblyInfo.cs
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.csproj.CoreCompileInputs.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\refint\Sistema-de-Vacunacion-COVID19-C#.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.pdb
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\Sistema-de-Vacunacion-COVID19-C#.genruntimeconfig.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\Sistema-de-Vacunacion-COVID19-C#\obj\Debug\net10.0\ref\Sistema-de-Vacunacion-COVID19-C#.dll
